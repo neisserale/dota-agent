@@ -1,0 +1,20 @@
+[project]
+name = "dota-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "langchain>=1.2.18",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-ollama>=1.1.0",
+    "langchain-openai>=1.2.1",
+    "langchain-tavily>=0.2.18",
+    "nest-asyncio>=1.6.0",
+    "openai>=2.36.0",
+    "pypdf>=6.11.0",
+    "python-dotenv>=1.2.2",
+    "streamlit>=1.57.0",
+]
